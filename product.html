@@ -295,7 +295,7 @@ src="https://www.facebook.com/tr?id=2211911843055547&ev=PageView&noscript=1"/></
           <div style="display:grid;gap:16px;">
             <div><label class="flab" for="f-nom" data-i18n="label_nom">Nom complet</label><input id="f-nom" class="inp" type="text" required data-i18n-ph="ph_nom" placeholder="Ex. Salma Benali"></div>
             <div><label class="flab" for="f-tel" data-i18n="label_tel">Téléphone</label><input id="f-tel" class="inp" type="tel" required placeholder="06 00 00 00 00"></div>
-            <div><label class="flab" for="f-adr" data-i18n="label_adr">Adresse de livraison</label><textarea id="f-adr" class="inp" required data-i18n-ph="ph_adr" placeholder="Ville, rue, numéro, quartier…"></textarea></div>
+            <div><label class="flab" for="f-adr" data-i18n="label_adr">Ville</label><input id="f-adr" class="inp" type="text" required data-i18n-ph="ph_adr" placeholder="Ex. Casablanca"></div>
           </div>
           <div style="margin-top:24px;border-top:1px solid #e8e2d9;padding-top:18px;display:grid;gap:11px;font-size:14px;color:#6b6459;">
             <div class="srow"><span data-i18n="sum_product">Produit</span><span data-i18n="prod_name" style="color:#15130f;">Manteau long à épaulettes en cachemire</span></div>
@@ -363,7 +363,7 @@ var I18N = {
     footer_copy: "© 2026 Girl’s House — Livraison partout au Maroc · Paiement à la livraison",
     modal_eyebrow: "Paiement à la livraison", modal_title: "Commander maintenant",
     modal_sub: "Remplissez vos informations — nous vous livrons à domicile, paiement à la réception.",
-    label_nom: "Nom complet", ph_nom: "Ex. Salma Benali", label_tel: "Téléphone", label_adr: "Adresse de livraison", ph_adr: "Ville, rue, numéro, quartier…",
+    label_nom: "Nom complet", ph_nom: "Ex. Salma Benali", label_tel: "Téléphone", label_adr: "Ville", ph_adr: "Ex. Casablanca",
     sum_product: "Produit", sum_sizeqty: "Taille · Quantité", sum_color: "Coloris", sum_total: "Total",
     confirm_btn: "Confirmer la commande",
     order_error: "Une erreur s’est produite. Réessayez, ou contactez-nous sur WhatsApp.",
@@ -399,7 +399,7 @@ var I18N = {
     footer_copy: "© 2026 Girl’s House — Delivery across Morocco · Cash on delivery",
     modal_eyebrow: "Cash on delivery", modal_title: "Order now",
     modal_sub: "Fill in your details — we deliver to your home, you pay on receipt.",
-    label_nom: "Full name", ph_nom: "e.g. Salma Benali", label_tel: "Phone", label_adr: "Delivery address", ph_adr: "City, street, number, area…",
+    label_nom: "Full name", ph_nom: "e.g. Salma Benali", label_tel: "Phone", label_adr: "City", ph_adr: "e.g. Casablanca",
     sum_product: "Product", sum_sizeqty: "Size · Quantity", sum_color: "Colour", sum_total: "Total",
     confirm_btn: "Confirm order",
     order_error: "Something went wrong. Please try again, or contact us on WhatsApp.",
@@ -435,7 +435,7 @@ var I18N = {
     footer_copy: "© 2026 Girl’s House — توصيل إلى جميع أنحاء المغرب · الدفع عند الاستلام",
     modal_eyebrow: "الدفع عند الاستلام", modal_title: "اطلب الآن",
     modal_sub: "املأ معلوماتك — نوصّل إلى منزلك، والدفع عند الاستلام.",
-    label_nom: "الاسم الكامل", ph_nom: "مثال: سلمى بنعلي", label_tel: "الهاتف", label_adr: "عنوان التوصيل", ph_adr: "المدينة، الشارع، الرقم، الحي…",
+    label_nom: "الاسم الكامل", ph_nom: "مثال: سلمى بنعلي", label_tel: "الهاتف", label_adr: "المدينة", ph_adr: "مثال: الدار البيضاء",
     sum_product: "المنتج", sum_sizeqty: "المقاس · الكمية", sum_color: "اللون", sum_total: "المجموع",
     confirm_btn: "تأكيد الطلب",
     order_error: "حدث خطأ ما. حاول مرة أخرى أو تواصل معنا عبر واتساب.",
@@ -554,6 +554,7 @@ function applyLang(lang) {
     document.getElementById("successView").style.display = "none";
     syncSummary();
     overlay.classList.add("open");
+    if (window.fbq) { fbq("track", "InitiateCheckout", { content_name: "Manteau long à épaulettes en cachemire", value: PRICE * state.qty, currency: "MAD" }); }
   }
   function closeModal() { overlay.classList.remove("open"); }
   document.getElementById("orderBtn").addEventListener("click", openModal);
