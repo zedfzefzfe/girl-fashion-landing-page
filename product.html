@@ -554,9 +554,10 @@ function applyLang(lang) {
     document.getElementById("successView").style.display = "none";
     syncSummary();
     overlay.classList.add("open");
+    sticky.classList.remove("show");
     if (window.fbq) { fbq("track", "InitiateCheckout", { content_name: "Manteau long à épaulettes en cachemire", value: PRICE * state.qty, currency: "MAD" }); }
   }
-  function closeModal() { overlay.classList.remove("open"); }
+  function closeModal() { overlay.classList.remove("open"); sticky.classList.add("show"); }
   document.getElementById("orderBtn").addEventListener("click", openModal);
   document.getElementById("closeBtn").addEventListener("click", closeModal);
   document.getElementById("okCloseBtn").addEventListener("click", closeModal);
@@ -564,7 +565,7 @@ function applyLang(lang) {
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeModal(); });
   var sticky = document.getElementById("stickyCta");
   document.getElementById("stickyOrderBtn").addEventListener("click", openModal);
-  window.addEventListener("scroll", function () { if (window.scrollY > 480) sticky.classList.add("show"); else sticky.classList.remove("show"); }, { passive: true });
+  sticky.classList.add("show");
 
   function showConfirmation() {
     document.getElementById("okSize").textContent = state.size;
