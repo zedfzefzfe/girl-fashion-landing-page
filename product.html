@@ -39,6 +39,7 @@ src="https://www.facebook.com/tr?id=2211911843055547&ev=PageView&noscript=1"/></
   .size-btn { cursor: pointer; min-width: 54px; height: 50px; padding: 0 16px; border: 1px solid #d8d0c4; border-radius: 999px; font-size: 14px; letter-spacing: .06em; background: #fff; color: #15130f; transition: all .2s ease; }
   .size-btn:hover { border-color: #15130f; }
   .size-btn[aria-pressed="true"] { background: #15130f; color: #faf8f4; border-color: #15130f; }
+  .size-btn.oos { color: #c3bcb0; background: #f4f1ec; border-color: #e8e2d9; cursor: not-allowed; text-decoration: line-through; }
   .qty-btn { cursor: pointer; width: 50px; height: 50px; border: none; background: none; font-size: 20px; color: #15130f; transition: background .2s ease; }
   .qty-btn:hover { background: #f1ebe2; }
   .vthumb { cursor: pointer; aspect-ratio: 3/4; overflow: hidden; border: 1px solid #e8e2d9; background: #ece4d8; padding: 0; transition: border-color .2s ease; }
@@ -168,7 +169,7 @@ src="https://www.facebook.com/tr?id=2211911843055547&ev=PageView&noscript=1"/></
       <div style="flex:1 1 420px;min-width:0;">
         <p style="margin:0 0 12px;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#8a8276;">Girl's House</p>
         <h1 class="hero-title" data-i18n="prod_name" style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:54px;line-height:1.05;">Manteau long à épaulettes en cachemire</h1>
-        <p style="margin:20px 0 0;font-size:24px;letter-spacing:.02em;">Dh 699,00 MAD</p>
+        <p style="margin:20px 0 0;font-size:24px;letter-spacing:.02em;display:flex;align-items:center;gap:12px;flex-wrap:wrap;"><span style="text-decoration:line-through;color:#b4ac9f;font-size:19px;">Dh 850,00 MAD</span><span style="color:#a8572f;font-weight:500;">Dh 699,00 MAD</span><span style="background:#a8572f;color:#fff;font-size:11px;font-weight:600;letter-spacing:.1em;padding:4px 10px;border-radius:4px;">PROMO −18%</span></p>
         <p style="margin:12px 0 0;display:flex;align-items:center;gap:8px;font-size:14px;color:#6b7257;"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 6.5h11v9H3zM14 9.5h4l3 3v3h-7z" stroke-linejoin="round"/><circle cx="7" cy="17.5" r="1.7"/><circle cx="17.5" cy="17.5" r="1.7"/></svg><span data-i18n="ship_free_line">Livraison incluse · partout au Maroc</span></p>
         <p style="margin:16px 0 0;display:inline-flex;align-items:center;gap:8px;font-size:13px;color:#6b7257;"><span style="width:7px;height:7px;border-radius:50%;background:#6b7257;display:inline-block;"></span><span data-i18n="stock">En stock — expédié sous 24h</span></p>
 
@@ -177,12 +178,12 @@ src="https://www.facebook.com/tr?id=2211911843055547&ev=PageView&noscript=1"/></
         <div>
           <p data-i18n="size_label" style="margin:0 0 12px;font-size:13px;letter-spacing:.04em;">Taille</p>
           <div style="display:flex;gap:10px;flex-wrap:wrap;">
-            <button type="button" class="size-btn" data-size="S" aria-pressed="true">S</button>
-            <button type="button" class="size-btn" data-size="M" aria-pressed="false">M</button>
+            <button type="button" class="size-btn oos" data-size="S" aria-pressed="false" disabled title="Rupture de stock">S</button>
+            <button type="button" class="size-btn" data-size="M" aria-pressed="true">M</button>
             <button type="button" class="size-btn" data-size="L" aria-pressed="false">L</button>
             <button type="button" class="size-btn" data-size="XL" aria-pressed="false">XL</button>
             <button type="button" class="size-btn" data-size="XXL" aria-pressed="false">XXL</button>
-            <button type="button" class="size-btn" data-size="3XL" aria-pressed="false">3XL</button>
+            <button type="button" class="size-btn oos" data-size="3XL" aria-pressed="false" disabled title="Rupture de stock">3XL</button>
           </div>
         </div>
 
@@ -333,7 +334,7 @@ src="https://www.facebook.com/tr?id=2211911843055547&ev=PageView&noscript=1"/></
     <div style="max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:14px;justify-content:space-between;">
       <div style="min-width:0;">
         <p id="stickyName" data-i18n="prod_name" style="margin:0;font-family:'Cormorant Garamond',serif;font-size:19px;color:#15130f;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Manteau long à épaulettes en cachemire</p>
-        <p style="margin:2px 0 0;font-size:13px;color:#8a8276;">Dh 699,00 MAD · livraison incluse</p>
+        <p style="margin:2px 0 0;font-size:13px;color:#8a8276;"><s style="color:#b4ac9f;">Dh 850</s> Dh 699,00 MAD · livraison incluse</p>
       </div>
       <button type="button" id="stickyOrderBtn" class="btn btn-dark" data-i18n="cta_order" style="flex:0 0 auto;background:#15130f;color:#faf8f4;border:1px solid #15130f;padding:14px 24px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;white-space:nowrap;">Commandez votre manteau</button>
     </div>
@@ -496,7 +497,7 @@ function applyLang(lang) {
     { key: "gris", video: "assets/model-gris.mp4", poster: "assets/model-gris.jpg" },
     { key: "ecru", video: "assets/model-ecru.mp4", poster: "assets/model-ecru.jpg" }
   ];
-  var state = { size: "S", qty: 1, color: 0 };
+  var state = { size: "M", qty: 1, color: 0 };
 
   var EMAILJS_PUBLIC_KEY = "X6VzaYLSuLrBDAZL1";
   var EMAILJS_SERVICE_ID = "service_blt91oc";
