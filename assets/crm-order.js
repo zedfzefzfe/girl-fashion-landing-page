@@ -13,8 +13,8 @@
       Only nom and telephone are required; leave out what the form does not have. */
 (function () {
   'use strict';
-  var SUPABASE_URL = 'PASTE_SUPABASE_URL';            // e.g. https://abcd1234.supabase.co
-  var SUPABASE_KEY = 'PASTE_SUPABASE_PUBLISHABLE_KEY'; // sb_publishable_… (public, safe in the page)
+  var SUPABASE_URL = 'https://kghnepzrdeagycdsgepi.supabase.co'; // Girl's House project
+  var SUPABASE_KEY = 'sb_publishable_tKRnzEK1s4EeF2X2KpDkaA_c62xlfLc'; // publishable (public, safe in the page)
 
   function readCookie(name) {
     try {
