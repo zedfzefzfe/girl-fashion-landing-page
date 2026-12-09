@@ -23,6 +23,7 @@ src="https://www.facebook.com/tr?id=2211911843055547&ev=PageView&noscript=1"/></
 <!-- End Meta Pixel Code -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=El+Messiri:wght@500;600&family=Jost:wght@300;400;500&family=Pinyon+Script&family=Tajawal:wght@300;400;500&display=swap">
 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="assets/crm-order.js" defer></script>
 <style>
   body { margin: 0; background: #faf8f4; font-family: 'Jost', system-ui, sans-serif; color: #15130f; font-weight: 300; -webkit-font-smoothing: antialiased; }
   * { box-sizing: border-box; }
@@ -575,6 +576,8 @@ function applyLang(lang) {
     document.getElementById("okTotal").textContent = money(PRICE * state.qty);
     document.getElementById("formView").style.display = "none";
     document.getElementById("successView").style.display = "block";
+    /* Save the order in the Girl's House CRM (never blocks the confirmation screen) */
+    try { if (window.ghSaveOrder) ghSaveOrder({ nom: document.getElementById("f-nom").value, telephone: document.getElementById("f-tel").value, ville: document.getElementById("f-adr").value, produit: I18N.fr.prod_name, taille: state.size, couleur: I18N.fr["color_" + COLORS[state.color].key], quantite: state.qty, total: PRICE * state.qty }); } catch (e) {}
     if (window.fbq) { fbq("track", "Lead", { content_name: "Manteau long à épaulettes en cachemire", value: PRICE * state.qty, currency: "MAD" }); }
   }
   document.getElementById("orderForm").addEventListener("submit", function (e) {
