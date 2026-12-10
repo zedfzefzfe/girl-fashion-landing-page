@@ -157,12 +157,15 @@ src="https://www.facebook.com/tr?id=2211911843055547&ev=PageView&noscript=1"/></
         <div style="position:relative;background:#ece4d8;aspect-ratio:3/4;overflow:hidden;">
           <video id="mainVideo" src="assets/model-gris.mp4" poster="assets/model-gris.jpg" autoplay muted loop playsinline preload="metadata" style="width:100%;height:100%;object-fit:cover;object-position:center 55%;display:block;"></video>
         </div>
-        <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:12px;">
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px;">
           <button type="button" class="vthumb" data-color="0" aria-pressed="true" aria-label="Gris">
             <img src="assets/model-gris.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:center 40%;">
           </button>
           <button type="button" class="vthumb" data-color="1" aria-pressed="false" aria-label="Écru">
             <img src="assets/model-ecru.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:center 40%;">
+          </button>
+          <button type="button" class="vthumb" data-color="2" aria-pressed="false" aria-label="Anthracite">
+            <img src="assets/model-anthracite.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:center 40%;">
           </button>
         </div>
       </div>
@@ -193,6 +196,7 @@ src="https://www.facebook.com/tr?id=2211911843055547&ev=PageView&noscript=1"/></
           <div style="display:flex;gap:12px;">
             <button type="button" class="color-btn" data-color="0" aria-pressed="true" aria-label="Gris" style="background:#8e9aa1;"></button>
             <button type="button" class="color-btn" data-color="1" aria-pressed="false" aria-label="Écru" style="background:#e4ddcc;"></button>
+            <button type="button" class="color-btn" data-color="2" aria-pressed="false" aria-label="Anthracite" style="background:#47484c;"></button>
           </div>
         </div>
 
@@ -238,7 +242,7 @@ src="https://www.facebook.com/tr?id=2211911843055547&ev=PageView&noscript=1"/></
       <div style="flex:1 1 380px;min-width:0;">
         <p data-i18n="desc_eyebrow" style="margin:0 0 14px;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#7c4a32;">Description</p>
         <h2 data-i18n="desc_title" style="margin:0 0 20px;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:34px;line-height:1.15;">Une silhouette longue, enveloppante</h2>
-        <p data-i18n="desc_p1" style="margin:0 0 16px;font-size:16px;line-height:1.8;color:#6b6459;">Taillé dans un pur cachemire au tombé souple, ce manteau long se porte ceinturé pour souligner la taille, ou ouvert sur une allure plus fluide. Le col montant et les lignes épurées en font une pièce intemporelle. Disponible en Gris et en Écru.</p>
+        <p data-i18n="desc_p1" style="margin:0 0 16px;font-size:16px;line-height:1.8;color:#6b6459;">Taillé dans un pur cachemire au tombé souple, ce manteau long se porte ceinturé pour souligner la taille, ou ouvert sur une allure plus fluide. Le col montant et les lignes épurées en font une pièce intemporelle. Disponible en Gris, Écru et Anthracite.</p>
         <p data-i18n="desc_p2" style="margin:0;font-size:16px;line-height:1.8;color:#6b6459;">Une confection soignée, livrée partout au Maroc, directement à votre porte.</p>
       </div>
       <div style="flex:1 1 300px;min-width:0;">
@@ -354,11 +358,11 @@ var I18N = {
     cod_reassure: "Commandez sans risque — vous payez seulement à la réception, chez vous.",
     stock: "En stock — expédié sous 24h",
     size_label: "Taille", color_label: "Couleur :", qty_label: "Quantité",
-    color_gris: "Gris", color_ecru: "Écru",
+    color_gris: "Gris", color_ecru: "Écru", color_anthracite: "Anthracite",
     order_btn: "Commander — Paiement à la livraison",
     reassure: "Paiement à la livraison · Livraison 24–48h · Échange sous 48h",
     desc_eyebrow: "Description", desc_title: "Une silhouette longue, enveloppante",
-    desc_p1: "Taillé dans un pur cachemire au tombé souple, ce manteau long se porte ceinturé pour souligner la taille, ou ouvert sur une allure plus fluide. Le col montant et les lignes épurées en font une pièce intemporelle. Disponible en Gris et en Écru.",
+    desc_p1: "Taillé dans un pur cachemire au tombé souple, ce manteau long se porte ceinturé pour souligner la taille, ou ouvert sur une allure plus fluide. Le col montant et les lignes épurées en font une pièce intemporelle. Disponible en Gris, Écru et Anthracite.",
     desc_p2: "Une confection soignée, livrée partout au Maroc, directement à votre porte.",
     det_eyebrow: "Détails", det_comp_label: "Composition", det_comp_val: "100% cachemire",
     det_col_label: "Coloris", det_col_val: "Gris · Écru", det_care_label: "Entretien", det_care_val: "Nettoyage à sec", det_ref_label: "Référence",
@@ -390,11 +394,11 @@ var I18N = {
     cod_reassure: "Order risk-free — you only pay on delivery, at your door.",
     stock: "In stock — ships within 24h",
     size_label: "Size", color_label: "Colour:", qty_label: "Quantity",
-    color_gris: "Grey", color_ecru: "Ecru",
+    color_gris: "Grey", color_ecru: "Ecru", color_anthracite: "Charcoal",
     order_btn: "Order — Cash on delivery",
     reassure: "Cash on delivery · Delivery 24–48h · Exchange within 48h",
     desc_eyebrow: "Description", desc_title: "A long, enveloping silhouette",
-    desc_p1: "Cut from pure cashmere with a soft drape, this long coat can be worn belted to define the waist, or open for a more fluid look. The stand collar and clean lines make it a timeless piece. Available in Grey and Ecru.",
+    desc_p1: "Cut from pure cashmere with a soft drape, this long coat can be worn belted to define the waist, or open for a more fluid look. The stand collar and clean lines make it a timeless piece. Available in Grey, Ecru and Charcoal.",
     desc_p2: "Carefully crafted, delivered anywhere in Morocco, straight to your door.",
     det_eyebrow: "Details", det_comp_label: "Composition", det_comp_val: "100% cashmere",
     det_col_label: "Colours", det_col_val: "Grey · Ecru", det_care_label: "Care", det_care_val: "Dry clean only", det_ref_label: "Reference",
@@ -426,11 +430,11 @@ var I18N = {
     cod_reassure: "اطلب دون أي مخاطرة — تدفع فقط عند الاستلام في منزلك.",
     stock: "متوفر — يُشحن خلال 24 ساعة",
     size_label: "المقاس", color_label: "اللون:", qty_label: "الكمية",
-    color_gris: "رمادي", color_ecru: "عاجي",
+    color_gris: "رمادي", color_ecru: "عاجي", color_anthracite: "رمادي فحمي",
     order_btn: "اطلب الآن — الدفع عند الاستلام",
     reassure: "الدفع عند الاستلام · التوصيل خلال 24–48 ساعة · الاستبدال خلال 48 ساعة",
     desc_eyebrow: "الوصف", desc_title: "إطلالة طويلة وأنيقة",
-    desc_p1: "مصنوع من الكشمير الخالص بانسيابية ناعمة، يُلبس هذا المعطف الطويل بحزام لإبراز الخصر أو مفتوحًا لإطلالة أكثر انسيابية. الياقة المرتفعة والخطوط الأنيقة تجعله قطعة خالدة. متوفر باللونين الرمادي والعاجي.",
+    desc_p1: "مصنوع من الكشمير الخالص بانسيابية ناعمة، يُلبس هذا المعطف الطويل بحزام لإبراز الخصر أو مفتوحًا لإطلالة أكثر انسيابية. الياقة المرتفعة والخطوط الأنيقة تجعله قطعة خالدة. متوفر بثلاثة ألوان: الرمادي والعاجي والرمادي الفحمي.",
     desc_p2: "صناعة متقنة، تُوصَّل إلى جميع أنحاء المغرب مباشرة إلى باب منزلك.",
     det_eyebrow: "التفاصيل", det_comp_label: "المكونات", det_comp_val: "100% كشمير",
     det_col_label: "الألوان", det_col_val: "رمادي · عاجي", det_care_label: "العناية", det_care_val: "تنظيف جاف فقط", det_ref_label: "المرجع",
@@ -496,7 +500,8 @@ function applyLang(lang) {
   var PRICE = 599;
   var COLORS = [
     { key: "gris", video: "assets/model-gris.mp4", poster: "assets/model-gris.jpg" },
-    { key: "ecru", video: "assets/model-ecru.mp4", poster: "assets/model-ecru.jpg" }
+    { key: "ecru", video: "assets/model-ecru.mp4", poster: "assets/model-ecru.jpg" },
+    { key: "anthracite", video: "assets/model-anthracite.mp4", poster: "assets/model-anthracite.jpg" }
   ];
   var state = { size: "M", qty: 1, color: 0 };
 
